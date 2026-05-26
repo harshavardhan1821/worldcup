@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.DS_Store
+.streamlit/
+env/
+*.pyc
+*.pyo
+*.pyd
+__pypackages__/
+*.sqlite3
+*.log
